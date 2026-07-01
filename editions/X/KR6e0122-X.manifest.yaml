@@ -1,0 +1,108 @@
+canonical_identifier: bkk:krp/KR6e0122/X/v1
+canonical_location: https://kanripo.org/bkk/KR6e0122/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經要解
+  identifiers:
+    krp: KR6e0122
+    cbeta: X08n0238
+    cbeta_old_id: X08n0238
+    authorityid: CA0001432
+    json_key: X0238
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X08/X08n0238.xml
+    old_id: X08n0238
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0122_000-X.yaml, hash: 'sha256:b3eb91ca24d3de22a2f1b9790c33ea2060e8d3ac2924983fc743c0de09ec8163'}
+  - {seq: 1, filename: KR6e0122_001-X.yaml, hash: 'sha256:79b7c98a79ee2def198b522884b31466a4c72c3217b49875416a3e382c7bdc62'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0122_000-X.markers.yaml, hash: 'sha256:fcebf8db96cec41f065baa3871bf76e5aefc8e4181b80c983663e2d664ba9a47'}
+  - {seq: 1, role: markers, filename: assets/KR6e0122_001-X.markers.yaml, hash: 'sha256:e93a83115700af4e2d8202e96b303adebe7b1601d26996ac64295a4c0c008f9f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0122_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 賢首時儀教觀圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6e0122_X_000-mulu-2
+    span:
+    - front
+    - 7
+    - 7
+  label: 法界觀境普融無盡圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0122_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 23212
+  label: 大方廣佛華嚴經要解
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0122_X_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0122_X_001-mulu-2
+    span:
+    - body
+    - 136
+    - 136
+  label: 初懸敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0122_X_001-mulu-3
+    span:
+    - body
+    - 933
+    - 933
+  label: 二釋題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0122_X_001-mulu-4
+    span:
+    - body
+    - 1205
+    - 1205
+  label: 三科解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0122_X_001-mulu-5
+    span:
+    - body
+    - 22804
+    - 22804
+  label: 五悔解
+  type: mulu
+  level: 1
+hash: sha256:b43fcf95be2365695d65b770ba5b62124912f1c4de648b4a6961b8bdc5d40817

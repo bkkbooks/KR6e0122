@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0122_000.yaml, hash: 'sha256:b3eb91ca24d3de22a2f1b9790c33ea2060e8d3ac2924983fc743c0de09ec8163'}
-  - {seq: 1, filename: KR6e0122_001.yaml, hash: 'sha256:3caf14ff87b059c11cfe74e86099cb94d34f9c4272203a1e771cdc03b6f6c988'}
+  - {seq: 1, filename: KR6e0122_001.yaml, hash: 'sha256:79b7c98a79ee2def198b522884b31466a4c72c3217b49875416a3e382c7bdc62'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0122_001.markers.yaml, hash: 'sha256:e68beec9ba7f1bf0f921ce7a57a68cc5ef79e196c341192da382211663963f58'}
+  - {seq: 0, role: markers, filename: assets/KR6e0122_000.markers.yaml, hash: 'sha256:e385726e8c863aeb44f6e2046fc8d0b5028d57060ed218b975be399b972dc532'}
+  - {seq: 1, role: markers, filename: assets/KR6e0122_001.markers.yaml, hash: 'sha256:5a5f29c7d3c32bd80d5ba1d21b8ccacb5c9f9444ea8d17d6d5f306ea43c29bf7'}
 table_of_contents:
 - ref:
     seq: 0
@@ -106,7 +107,4 @@ table_of_contents:
   label: 五悔解
   type: mulu
   level: 1
-hash: sha256:2cbd8e890560e5ab90cd9ff8f711a5f25d94612973093cb6051f0039f236123b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:56bb7e54b0c1d8d84f8302fdc4ecda54f398a9997954f5aa8d640fefe98d131c
